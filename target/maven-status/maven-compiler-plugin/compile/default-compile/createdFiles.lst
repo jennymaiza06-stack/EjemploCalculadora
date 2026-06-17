@@ -1,0 +1,6 @@
+ec\edu\espoch\ejemplocalculadora\modelo\Acceso\Calculadoras.class
+ec\edu\espoch\ejemplocalculadora\modelo\Interfaces\InterCalculadora.class
+ec\edu\espoch\ejemplocalculadora\view\View.class
+ec\edu\espoch\ejemplocalculadora\controlador\ControlCalculadora.class
+ec\edu\espoch\ejemplocalculadora\modelo\Objetos\Calculadora.class
+ec\edu\espoch\ejemplocalculadora\EjemploCalculadora.class
